@@ -11,7 +11,7 @@ body {
     /* box-shadow: cnt_pixeles_corridos_a_la_derecha (si es negativo hacía la izquierda), cnt_pixeles_corridos_hacia_abajo (si es negativo hacía arriba), desenfoque_sombra, expansión_sombra, color */
     box-shadow: 0 0 40px 0 #0007;
     padding: 20px;
-    padding-top: 10px;
+    padding-top: 12px;
     box-sizing: border-box;
     font-family: sans-serif;
     color: #444;
